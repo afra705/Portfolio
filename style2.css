@@ -1,0 +1,282 @@
+h1{
+	background-color:#754043;
+	padding:15px;
+	color:white;
+}
+*{
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-decoration: none;
+}
+
+nav .logo{
+  color: white;
+  font-size: 33px;
+  font-weight: bold;
+  line-height: 70px;
+  padding-left: 110px;
+}
+nav{
+  height: 70px;
+  background: #A36361;
+  box-shadow: 0 3px 15px rgba(0,0,0,.4);
+}
+nav ul{
+  float: right;
+  margin-right: 30px;
+}
+nav ul li{
+  display: inline-block;
+}
+nav ul li a{
+  color: white;
+  display: block;
+  padding: 0 15px;
+  line-height: 70px;
+  font-size: 20px;
+  background: #A36361;
+  transition: .5s;
+}
+nav ul li a:hover,
+nav ul li a.active{
+  color: #754043;
+}
+nav ul ul{
+  position: absolute;
+  top: 85px;
+  border-top: 3px solid #754043;
+  opacity: 0;
+  visibility: hidden;
+}
+nav ul li:hover > ul{
+  top: 70px;
+  opacity: 1;
+  visibility: visible;
+  transition: .3s linear;
+}
+nav ul ul li{
+  width: 222px;
+  display: list-item;
+  position: relative;
+  border: 1px solid #D3A29D;
+  border-top: none;
+}
+nav ul ul li a{
+  line-height: 50px;
+}
+nav ul ul ul{
+  border-top: none;
+}
+nav ul ul ul li{
+  position: relative;
+  top: -70px;
+  left: 150px;
+}
+nav ul ul li a i{
+  margin-left: 45px;
+}
+section{
+  background:; 
+  background-position:;
+  background-size:;
+  height:;
+}
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+	
+}
+.Portfolio {
+    background-size: 100% 100%;
+    width: 100%;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+
+.Portfolio .intro {
+    text-align: center;
+    margin: 0 5rem;
+	margin-right:700px;
+}
+
+.Portfolio .intro-buttons {
+    margin: 2rem 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+	
+}
+.pic{
+	float:right;
+	border-radius: 100px;
+}
+.work{
+	background-color:white;
+}
+.images{
+	margin-left:36px;
+}
+.WebDesign{
+	border:2px solid black;
+	width:300px;
+	text-align:justify;
+	float:left;
+	margin-right:60px;
+	margin-left:130px;
+	background-color:#B98663;
+	color:white;
+	height:400px;
+	font-size:16px;
+}
+.WebDevelopment{
+	border:2px solid black;
+	width:300px;
+	text-align:justify;
+	float:left;
+	margin-right:60px;
+	background-color:#B98663;
+	color:white;
+	height:400px;
+	font-size:18px;
+}
+
+.GraphicsDesign{
+	border:2px solid black;
+	width:300px;
+	text-align:justify;
+	float:left;
+	margin-right:60px;
+	background-color:#B98663;
+	color:white;
+	height:400px;
+	font-size:18px;
+}
+
+.videoEditing{
+	border:2px solid black;
+	width:300px;
+	text-align:justify;
+	float:left;
+	margin-right:60px;
+	background-color:#B98663;
+	color:white;
+	height:400px;
+	font-size:16px;
+}
+/* contact.css*/
+input[type=text], select, textarea {
+  width: 100%;
+  padding: 12px; 
+  border: 1px solid #ccc; 
+  border-radius: 4px; 
+  box-sizing: border-box;
+  margin-top: 6px;
+  margin-bottom: 16px; 
+  resize: vertical 
+}
+input[type=submit] {
+  background-color: #754043;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+input[type=submit]:hover {
+  background-color:#754043;
+}
+.container {
+  border-radius: 5px;
+  background-color: #f2f2f2;
+  padding: 20px;
+}
+.lead-para{
+	background-color:#A6674C;
+	padding:100px;
+	height:350px;
+	color:white;
+	font-size:16px;
+	text-align:justify;
+}
+
+/* picture */
+.pic1{
+	margin-top:-450px;
+	margin-left:900px;
+	border-radius: 25px;
+}
+.my-heading{
+	background-color:white;
+	text-align:center;
+	color:navy;
+	font-size:30px;
+}
+
+.footer {
+    background-color: #000;
+    color: #fff;
+    padding: 2rem;
+	margin-top:100px;
+}
+
+.footer-list-items {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    width: 50px;
+    margin: 1rem 1rem 0 1rem;
+    border-radius: 50%;
+    background-color: #754043;
+}
+
+.footer-links {
+    font-size: 24px;
+    color: #fff;
+    text-decoration: none;
+}
+
+.social-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-menu {
+    padding: 0 5rem;
+}
+
+.footer-menu .footer-menu-list {
+    display: flex;
+    list-style: none;
+}
+/* top button*/
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+}
+
+#myBtn {
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 30px;
+  z-index: 99;
+  font-size: 18px;
+  border: none;
+  outline: none;
+  background-color: navy;
+  color: white;
+  cursor: pointer;
+  padding: 15px;
+  border-radius: 4px;
+}
+
+#myBtn:hover {
+  background-color: #555;
+}
